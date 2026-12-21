@@ -43,25 +43,6 @@ The dataset is organized into training, validation, and testing folders. Data au
 applied during training to improve the model's ability to handle different images.
 The model is evaluated using accuracy, precision, recall, F1-score, and a confusion matrix.
 
-**Project Structure**
-
-Fruit-Ripeness-Detection/
-│
-├── app.py
-├── train.py
-├── model.py
-│
-├── saved_model/
-│   ├── best_fruit_model.keras
-│   ├── fruit_ripeness_model.keras
-│   ├── class_names.json
-│   ├── training_history.csv
-│   ├── training_graph.png
-│   ├── confusion_matrix.png
-│   └── classification_report.txt
-│
-└── README.md
-
 
 **Future Improvements**
 
